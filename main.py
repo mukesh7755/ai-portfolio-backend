@@ -11,7 +11,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",      # local frontend
-        "https://your-frontend.vercel.app"  # replace with your real Vercel URL
+        "https://ai-portfolio-frontend-upaz.vercel.app/"  # replace with your real Vercel URL
     ],
     allow_credentials=True,
     allow_methods=["*"],
